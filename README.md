@@ -27,10 +27,20 @@ Everything on the board is live and saved:
 - **Streak / trends / consistency** — computed from your logged history.
 - **Automatic day rollover** — a new calendar day snapshots yesterday into your 7-day trends and resets today.
 
+## Per-weekday plans
+Each day of the week has its **own** workout, supplement stack, and nutrition goals
+(calories, protein, carbs, fat, water). The board automatically loads the right plan for
+the current day, and at midnight rollover it swaps to the next day's plan. New accounts
+start with a sensible PPL-style week (training days vs. lower-carb rest days) — all fully
+editable. Editing e.g. "Monday" changes every Monday going forward; editing the current
+day updates today's board live without wiping your logged progress.
+
 ## Everything is editable (avatar → Settings)
-Name · accent color · units (kg/lb) · daily goals (calories, protein, carbs, fat, water,
-goal weight) · full supplement stack (add/edit/delete) · workout name + exercises
-(add/edit/delete) · show/hide progress photo · reset today · erase all data · sign out.
+- **Global:** name · goal weight · accent color · units (kg/lb) · show/hide progress photo
+- **Per weekday** (pick the day at the top of "Weekly plan"): calories, protein, carbs,
+  fat, water · full supplement stack (add/edit/delete) · workout name + exercises (add/edit/delete)
+- **Copy a day's plan to any other day(s)** in one tap
+- **Data:** reset today · erase all data · sign out
 
 ## Deploy — GitHub Pages
 1. Create a new **public** repo on GitHub (e.g. `protocol`).
